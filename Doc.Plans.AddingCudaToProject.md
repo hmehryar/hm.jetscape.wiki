@@ -1,0 +1,1 @@
+Coming up with a plan of how to add CUDA to the project and how to migrate the current code to it.
