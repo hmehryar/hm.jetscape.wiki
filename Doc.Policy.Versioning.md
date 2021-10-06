@@ -1,0 +1,2 @@
+* Each issue shall create a version after transferring into the done column in the Kanban board.
+* At the end of each milestone, after closing the milestone, a version should be released which contains all the working features of the milestone
